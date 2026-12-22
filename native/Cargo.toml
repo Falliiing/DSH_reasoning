@@ -1,0 +1,21 @@
+[package]
+name = "dsh-reasoning-leak-guard-native"
+version = "2.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+napi = "2.16.17"
+napi-derive = "2.16.13"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

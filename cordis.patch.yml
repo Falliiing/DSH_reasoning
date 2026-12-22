@@ -1,0 +1,8 @@
+- insert:
+    - id: reasoning-leak-guard
+      name: dsh-reasoning-leak-guard
+      config:
+        enabled: true
+        allowMarkdownCode: true
+        detectReasoningEcho: true
+        warningTemplate: "你的模型{model}疑似遇到'thinking 状态溢出'已为你停止输出"
